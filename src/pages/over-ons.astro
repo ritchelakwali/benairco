@@ -5,8 +5,8 @@ import OverBenIllustration from '~/components/OverBenIllustration.astro';
 ---
 
 <BaseLayout
-  title="Over Ben"
-  description={`${site.owner.name}, eigenaar van Benairco, plaatst al jaren airco's bij particulieren in de Achterhoek en Twente.`}
+  title="Over Benairco"
+  description={`Benairco is een eenmanszaak uit ${site.address.city}: één vaste installateur die al jaren airco's plaatst bij particulieren in de Achterhoek en Twente.`}
 >
   <article class="py-14 md:py-20">
     <div class="container-content grid gap-12 md:grid-cols-[2fr_3fr] md:items-center">
@@ -16,20 +16,21 @@ import OverBenIllustration from '~/components/OverBenIllustration.astro';
 
       <div class="prose-readable">
         <p class="text-sm font-semibold uppercase tracking-wider text-[var(--color-accent-600)]">
-          De mens achter Benairco
+          Over Benairco
         </p>
         <h1 class="mt-2 font-serif text-3xl text-[var(--color-primary-900)] md:text-4xl">
-          {site.owner.name}, {site.address.city}
+          Eén vaste installateur uit {site.address.city}
         </h1>
 
         <p class="mt-6">
-          Ben is geboren en getogen in de Achterhoek en plaatst al jaren airco's
-          bij particulieren in de regio. De afgelopen jaren als onderaannemer voor
-          andere installatiebedrijven, sinds 2024 onder zijn eigen merk Benairco.
+          Achter Benairco staat één installateur, geboren en getogen in de
+          Achterhoek, die al jaren airco's plaatst bij particulieren in de regio.
+          Eerst als onderaannemer voor andere installatiebedrijven, sinds 2024
+          onder de eigen naam Benairco.
         </p>
 
         <p>
-          Ben doet alles zelf: het eerste gesprek, de opname bij je thuis, de
+          Alles gebeurt door dezelfde persoon: het eerste gesprek, de opname bij je thuis, de
           installatie en het onderhoud daarna. Je hebt dus steeds met dezelfde
           persoon te maken.
         </p>
